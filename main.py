@@ -1,9 +1,10 @@
-"""The perfect iced matcha latte, in grams.
+"""The perfect iced matcha latte, weighed in grams.
 
 A short home recipe with weighed ratios, plain whisking and
 layering steps, and one temperature tip that keeps the matcha
 sweet instead of bitter. Ratios scale linearly: keep matcha to
-milk near 1:37 by weight and the layer stays clean.
+milk near 1:37 by weight and the green layer stays clean over
+the white milk until the first stir.
 """
 
 import os
@@ -20,6 +21,7 @@ TEXT = (
     "matcha bitter, so 75°C is the sweet spot — literally."
 )
 
+assert "\n" not in TEXT
 assert TEXT == TEXT.strip()
 assert 1 <= len(TEXT) <= MAX_CHARS
 
